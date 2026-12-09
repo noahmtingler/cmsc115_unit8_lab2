@@ -40,16 +40,16 @@ Commit message:
 ## Iteration 3
 
 Final behavior:
--
+- The method returns the largest integer in an array, including arrays containing negative numbers. If the array is empty, the method returns Integer.MIN_VALUE.
 
 What was fixed:
--
+- An if statement was added to check whether the array is empty before accessing its first element. This prevented the ArrayIndexOutOfBoundsException and allowed all four JUnit tests to pass.
 
 What you learned:
--
+- I learned that providing AI with specific requirements and identifying edge cases can improve the accuracy and reliability of generated code. I also learned that testing is necessary to verify that the generated code functions as intended.
 
 Commit message:
--
+- Iteration 3: final version passing all tests
 
 ---
 
