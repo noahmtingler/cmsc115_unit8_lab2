@@ -24,16 +24,16 @@ Commit message:
 ## Iteration 2
 
 What changed:
--
+- The AI-generated method now initializes a variable named largest using the first element of the array. It then compares each remaining element and returns the largest integer instead of calculating the sum.
 
 What improved:
--
+- The method now correctly identifies the largest integer in an array, including arrays containing negative numbers. All tests passed except testEmptyArray().
 
 What still failed and why:
--
+- The testEmptyArray() test failed with an ArrayIndexOutOfBoundsException because the method attempts to access values[0] when the array is empty.
 
 Commit message:
--
+-  Iteration 2: largest value implementation
 
 ---
 
