@@ -55,6 +55,11 @@ Commit message:
 
 ## Final Reflection
 
-- How did AI responses change across prompts?
-- How did testing affect your changes?
-- What did version control help you understand?
+How did AI responses change across prompts?
+- The initial prompt was vague, resulting in a method that calculated the sum of the array. The second prompt generated a method that returned the largest integer. The final prompt addressed the empty array condition, allowing the method to meet all requirements.
+
+How did testing affect your changes?
+- JUnit testing helped me identify problems with each implementation. The first iteration passed one test, the second iteration passed three tests, and the final iteration passed all four tests.
+
+What did version control help you understand?
+- Git helped me understand how individual changes contribute to the development of a working program. Separate commits allowed me to track improvements, compare implementations, and maintain a history of my progress.
